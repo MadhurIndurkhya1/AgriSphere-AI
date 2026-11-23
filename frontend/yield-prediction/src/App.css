@@ -1,0 +1,153 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f1f7f1;
+  color: #263b2b;
+}
+
+.header {
+  background: #176b3a;
+  color: white;
+  text-align: center;
+  padding: 22px;
+}
+
+.header h1 {
+  margin: 0 0 8px;
+}
+
+.header p {
+  margin: 0;
+}
+
+.container {
+  max-width: 650px;
+  margin: 35px auto;
+  padding: 28px;
+  background: white;
+  border-radius: 14px;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
+}
+
+.container h2 {
+  color: #176b3a;
+  margin-top: 0;
+}
+
+.subtitle {
+  color: #68766b;
+  margin-bottom: 24px;
+}
+
+.prediction-form {
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+}
+
+.prediction-form label {
+  font-weight: bold;
+}
+
+.prediction-form input,
+.prediction-form select {
+  padding: 12px;
+  border: 1px solid #cbd8ce;
+  border-radius: 7px;
+  font-size: 15px;
+  margin-bottom: 9px;
+}
+
+.prediction-form button {
+  background: #176b3a;
+  color: white;
+  border: none;
+  padding: 14px;
+  border-radius: 7px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.prediction-form button:hover {
+  background: #10552d;
+}
+
+.prediction-form button:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.result {
+  margin-top: 25px;
+  padding: 20px;
+  background: #edf8ef;
+  border-left: 5px solid #258348;
+  border-radius: 8px;
+}
+
+.result h3 {
+  color: #176b3a;
+}
+
+.note {
+  font-size: 13px;
+  color: #68766b;
+}
+
+.error {
+  color: #c62828;
+  margin-top: 18px;
+}
+
+@media (max-width: 700px) {
+  .container {
+    margin: 20px 12px;
+    padding: 20px;
+  }
+}
+
+
+.history-section {
+  margin-top: 35px;
+  padding-top: 25px;
+  border-top: 1px solid #ddd;
+}
+
+.history-section button {
+  margin-top: 12px;
+}
+
+.history-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  margin-top: 20px;
+}
+
+.history-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 850px;
+  background: white;
+}
+
+.history-table th,
+.history-table td {
+  border: 1px solid #ddd;
+  padding: 12px;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.history-table th {
+  background: #e8f5e9;
+  color: #245b32;
+}
+
+.history-table tr:nth-child(even) {
+  background: #f7faf7;
+}

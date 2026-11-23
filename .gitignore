@@ -1,28 +1,39 @@
-@"
-# Python
-__pycache__/
-*.py[cod]
-*.pyo
-
-# Virtual environment
-venv/
-.venv/
-env/
-
-# Environment variables
+# Environment variables and secrets
 .env
 .env.*
+!.env.example
 
-# Flask
-instance/
+# Dependencies
+node_modules/
 
-# IDE
-.vscode/
-
-# OS files
-.DS_Store
-Thumbs.db
+# Build files
+dist/
+build/
 
 # Logs
 *.log
-"@ | Set-Content ".gitignore"
+npm-debug.log*
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+
+# Local environment files
+.env.local
+.env.*.local
+
+# Private keys and certificates
+*.pem
+*.key
+*.p12
+
+# Local database and editor files
+*.sqlite
+*.db
+.vscode/
+
+# Backup files - do not upload
+*.backup
+*.backup.js
+database/backups/
